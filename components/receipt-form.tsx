@@ -628,7 +628,7 @@ export function ReceiptForm() {
                 id="accountName"
                 value={accountName}
                 onChange={(e) => setAccountName(e.target.value)}
-                placeholder="e.g. Sunnyrob Automobiles"
+                placeholder="e.g. SUNNYROB AUTOMOBILES LTD"
               />
             </div>
 
