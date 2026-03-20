@@ -118,7 +118,7 @@ export function PrintPreviewDialog({ open, onOpenChange, receipt, settings }: Pr
                   const next = fallbacks.shift()
                   if (next) img.src = next
                 }}
-                alt={settings?.businessName || "Sunnyrob Automobiles"}
+                alt={settings?.businessName || "SUNNYROB AUTOMOBILES LTD"}
                 width={200}
                 height={48}
                 style={{ height: 48, width: "auto" }}
@@ -225,7 +225,7 @@ export function PrintPreviewDialog({ open, onOpenChange, receipt, settings }: Pr
             <div className="text-center">
               <div className="h-10 flex items-end justify-center">
                 <div className="font-semibold uppercase tracking-wider">
-                  {settings?.signatureRight || "Sunnyrob Automobiles"}
+                  {settings?.signatureRight || "SUNNYROB AUTOMOBILES LTD"}
                 </div>
               </div>
               <div className="border-t border-gray-400 pt-2">
